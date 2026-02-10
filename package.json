@@ -1,0 +1,51 @@
+{
+  "name": "astrnest-docs",
+  "version": "1.0.0",
+  "description": "AstrNest Image Hosting Platform Official Documentation",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "serve": "vitepress preview docs --port 4173",
+    "clean": "rimraf docs/.vitepress/dist",
+    "lint": "eslint docs/**/*.md --fix",
+    "format": "prettier --write docs/**/*.md",
+    "test": "vitest run",
+    "deploy": "npm run build && echo 'Build completed, ready for deployment'",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "@types/node": "^20.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "rimraf": "^6.0.0",
+    "vitest": "^2.0.0"
+  },
+  "keywords": [
+    "astrnest",
+    "image-hosting",
+    "documentation",
+    "vitepress",
+    "spring-boot",
+    "vue",
+    "cloud-storage"
+  ],
+  "author": "AstrNest Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/luminous-ChenXi/astrnest-docs.git"
+  },
+  "homepage": "https://astrnest.com/docs",
+  "bugs": {
+    "url": "https://github.com/luminous-ChenXi/astrnest-docs/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
